@@ -29,7 +29,7 @@ Voici son diagramme:
 
 Voici la marche a suivre pour utiliser la classe "Match":
 1. Instancier un objet Match. Le constructeur prend en paramètres le lieu et les équipes:
-    + Match(string Lieu, Equipe Hote, Equipe Invite)
+    Match(string Lieu, Equipe Hote, Equipe Invite)
     Note: Equipe fait référence à la classe "Equipe", décrite plus loin.
 2. Appeler la méthode "jouer()" qui permet d'effectuer le match et d'en sortir un score pour chaque équipe.
 3. Attendre que le match soit terminé, c'est-à-dire que la méthode "isTermine()" renvoie "vrai".
