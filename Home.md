@@ -11,20 +11,21 @@ Un classement devra être fait après les matchs.
 La classe match permet de jouer un match entre deux équipes et d'en donner le score.
 Voici son diagramme:
 
-Match
--------------------------
- + Lieu : String         
- + Hote : Equipe         
- + Invite : Equipe       
- - scoreHote : int       
- - scoreInvite : int     
- - termine : boolean     
--------------------------
- + getScoreHote() : int  
- + getScoreInvite() : int
- + isTermine() : boolean 
- + jouer() : void        
--------------------------
+     +-------------------------+
+     |          Match          |
+     +-------------------------+
+     | + Lieu : String         |
+     | + Hote : Equipe         |
+     | + Invite : Equipe       |
+     | - scoreHote : int       |
+     | - scoreInvite : int     |
+     | - termine : boolean     |
+     +-------------------------+
+     | + getScoreHote() : int  |
+     | + getScoreInvite() : int|
+     | + isTermine() : boolean |
+     | + jouer() : void        |
+     +-------------------------+
 
 Voici la marche a suivre pour utiliser la classe "Match":
 1. Instancier un objet Match. Le constructeur prend en paramètres le lieu et les équipes:
