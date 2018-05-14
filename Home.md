@@ -35,6 +35,28 @@ Voici la marche a suivre pour utiliser la classe "Match":
 3. Attendre que le match soit terminé, c'est-à-dire que la méthode "isTermine()" renvoie "vrai".
 4. Aller chercher le score de chaque équipe via les getteurs.
 
+### Classe "Equipe"
+La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
+Voici son diagramme:
+
+     +--------------------------+
+     |          Equipe          |
+     +--------------------------+
+     | + nom: String            |
+     | + iD:short               |
+     | + palmares: list<String> |
+     | - joueurs: list<Joueur>  |
+     +--------------------------+
+     | + getNiveauEquipe() : int|
+     | + engager(Joueur) : void |
+     | + Afficher() : void      |
+     | +addpalmares(String):void|
+     +--------------------------+
+Voici la marche a suivre pour utiliser la classe "Equipe":
+1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
+    + Equipe(String nom, list<String> palmares, short iD)
+2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
+
 ### Classe "Joueur"
 
 La classe joueur permet de mémoriser le nom, nombre de buts et le niveau d'un joueur .
@@ -58,25 +80,3 @@ Voici la marche a suivre pour utiliser la classe "Joueur":
 2. Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
 Il est également possible d’ajouter un but marqué par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
-
-### Classe "Equipe"
-La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
-Voici son diagramme:
-
-     +--------------------------+
-     |          Equipe          |
-     +--------------------------+
-     | + nom: String            |
-     | + iD:short               |
-     | + palmares: list<String> |
-     | - joueurs: list<Joueur>  |
-     +--------------------------+
-     | + getNiveauEquipe() : int|
-     | + engager(Joueur) : void |
-     | + Afficher() : void      |
-     | +addpalmares(String):void|
-     +--------------------------+
-Voici la marche a suivre pour utiliser la classe "Equipe":
-1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
-    + Equipe(String nom, list<String> palmares, short iD)
-2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
