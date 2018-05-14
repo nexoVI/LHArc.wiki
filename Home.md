@@ -113,13 +113,13 @@ Voici la marche à suivre pour utiliser la classe Championnat :
 Prérequis : 
 -Avoir créer déjà des équipes pour un championnat (4 conseillé).
 
-1. Construire le championnat
-2. Ajouter les équipes aux championnat créer avec Ajouterequipe()
-3. Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
-4. Jouer les matchs avec JouerMatch(t1, t2), t1 et t2 sont des id des équipes créer avant
-5. Afficher les résultats des matchs avec AfficherMatchJoues() 
-   sont affichées
-6. Afficher le classementavec le nombre de point gagné pendant le championnat
+  + Construire le championnat
+  + Ajouter les équipes aux championnat créer avec Ajouterequipe()
+  +  Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
+  +  Jouer les matchs avec JouerMatch(t1, t2), t1 et t2 sont des id des équipes créer avant
+  + Afficher les résultats des matchs avec AfficherMatchJoues() 
+    sont affichées
+  + Afficher le classementavec le nombre de point gagné pendant le championnat
 
 Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe()
 La méthode Reinitialiser() permet de vider les paramètres du championnat
