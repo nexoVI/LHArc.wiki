@@ -1,8 +1,8 @@
 # Championnat de hockey LHArc
 
 Le but du projet est de créer un "simulateur" de championnat de hockey.
-Le simulateur doit être capable de créer un championnat avec un certain nombre d'équipe avec au moins 5 joueurs. Ensuite, il faut faire jouer toutes les équipes l'une contre l'autre (toute les combinaisons possible, sauf contre elle-même). Le résultat est sous forme de score qui distribuera les points en fonction.
-Un classement devra être fait après les matchs.
+Le simulateur doit être capable de créer un championnat avec un certain nombre d'équipe avec au moins 5 joueurs. Ensuite, il faut faire jouer toutes les équipes l'une contre l'autre (toute les combinaisons possible, sauf contre elle-même). Le résultat est sous forme de score qui distribuera les points en fonction. (v=3point, n=1p, d=0p)
+Un classement devra être fait après les matchs joués.
 
 ## Aperçu des classes
 
@@ -92,16 +92,16 @@ Voici son diagramme :
      +-------------------------------------------+
      |               Championnat                 |
      +-------------------------------------------+
-     | - Matches: List                           |
-     | - Equipes: List                           |
-     | - Nom : String                            |
+     | - listMatches: List                       |
+     | - listEquipe: List                        |
+     | - nom : String                            |
      +-------------------------------------------+
      | + Championat(nom : string)                |
      | + AjouterEquipe(equipe : Equipe) : void   |
      | + AgenderMatch() : void                   |
      | + JouerMatche(t1: short, t2: short) : void|
      | + Reinitialser :void                      |
-     | + AfficherEquipes() : void                |
+     | + AfficherEquipe() : void                 |
      | + AfficherMatchesJoues() : void           |
      | + AfficherClassement() : void             |
      +-------------------------------------------+
@@ -116,4 +116,10 @@ Prérequis :
 1. Construire le championnat
 2. Ajouter les équipes aux championnat créer avec Ajouterequipe()
 3. Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
-4. Jouer les matchs avec jouerMatch
+4. Jouer les matchs avec JouerMatch(t1, t2), t1 et t2 sont des id des équipes créer avant
+5. Afficher les résultats des matchs avec AfficherMatchJoues() 
+   sont affichées
+6. Afficher le classementavec le nombre de point gagné pendant le championnat
+
+Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe()
+La méthode Reinitialiser() permet de vider les paramètres du championnat
