@@ -46,16 +46,19 @@ Voici son diagramme:
      | + iD:short               |
      | + palmares: list<String> |
      | - joueurs: list<Joueur>  |
+     | -lieu : String           |
      +--------------------------+
      | + getNiveauEquipe() : int|
      | + engager(Joueur) : void |
      | + Afficher() : void      |
      | +addpalmares(String):void|
+     | + getLieu() : String     |
+     | + addButJoueur(int)       |
      +--------------------------+
 Voici la marche a suivre pour utiliser la classe "Equipe":
-1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
-    + Equipe(String nom, list<String> palmares, short iD)
-2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
+1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné, une iD de l'équipe et le lieu de l'équipe:
+    + Equipe(String nom, list<String> palmares, short iD, String lieu)
+2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur).Avec getLieu() il est possible de récupérer le lieu de l'équipe.Avec addButJoueur(int) il est possible d'ajouter un but à un joueur.  Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
 
 ### Classe "Joueur"
 
@@ -68,13 +71,10 @@ Voici son diagramme:
      | - nom: String            |
      | - nombreButs: int        |
      | - niveauJoueur: int      |
-     | -lieu : String           |
      +--------------------------+
      | + getNiveauJoueur() : int|
      | + addBut() : void        |
      | + Afficher() : void      |
-     | + getLieu() : String     |
-     | +addButJoueur(int)       |
      +--------------------------+
 
 Voici la marche a suivre pour utiliser la classe "Joueur":
