@@ -54,7 +54,7 @@ Voici son diagramme:
 
 Voici la marche a suivre pour utiliser la classe "Joueur":
 1. Instancier un objet Joueur. Le constructeur prend en paramètres le nom du joueur, le nombre de Buts déjà marqué par le joueur et le niveau du joueur:
-    + Joueur(string nom, int nombreButs, int niveauJoueur)
+Joueur(string nom, int nombreButs, int niveauJoueur)
 2. Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
 Il est également possible d’ajouter un but marqué par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
