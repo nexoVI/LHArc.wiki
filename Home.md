@@ -60,26 +60,22 @@ Il est également possible d’ajouter un but marqué par le joueur avec addBut(
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
 
 ### Classe "Equipe"
-La classe Equipe permet de mémoriser les palmares gagné, le niveau de l'équipe et tous les joueur engagé . 
+La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
 Voici son diagramme:
 
+|          Equipe          |
 
-     +--------------------------+
-     |          Equipe          |
-     +--------------------------+
-     | + nom: String            |
-     | + iD:short               |
-     | + palmares: list<String> |
-     | - joueurs: list<Joueur>  |
-     +--------------------------+
-     | + getNiveauEquipe() : int|
-     | + engager(Joueur) : void |
-     | + Afficher() : void      |
-     | +addpalmares(String):void|
-     +--------------------------+
+| + nom: String            |
+| + iD:short               |
+| + palmares: list<String> |
+| - joueurs: list<Joueur>  |
+
+| + getNiveauEquipe() : int|
+| + engager(Joueur) : void |
+| + Afficher() : void      |
+| +addpalmares(String):void|
+
 Voici la marche a suivre pour utiliser la classe "Equipe":
-
-1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmares déjà gagné et une iD de l'équipe:
-    + Equipe(String nom, list<String> palmares, short iD)
-
-2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible de engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() les palmares gagné par l'équipe et tous les joueurs engager par cette équipe. 
+1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
++ Equipe(String nom, list<String> palmares, short iD)
+2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
