@@ -62,7 +62,7 @@ Voici la marche a suivre pour utiliser la classe "Equipe":
 
 ### Classe "Joueur"
 
-La classe joueur permet de mémoriser le nom, nombre de buts et le niveau d'un joueur .
+La classe joueur permet de mémoriser le nom, nombre de buts et le niveau d'un joueur.
 Voici son diagramme:
 
      +--------------------------+
@@ -86,7 +86,7 @@ Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de b
 
 ### Classe Championnat
 
-La classe championnat ne peut se créer qu'à l'aide de la classe Equipe et de la classe Match.
+Cette classe permet de simuler un championnat de hockey.
 Voici son diagramme :
 
      +-------------------------------------------+
@@ -96,13 +96,24 @@ Voici son diagramme :
      | - Equipes: List                           |
      | - Nom : String                            |
      +-------------------------------------------+
-     | + AjouterEquipe() : int                   |
+     | + Championat(nom : string)                |
+     | + AjouterEquipe(equipe : Equipe) : void   |
      | + AgenderMatch() : void                   |
-     | + jouerMatche(t1: short, t2: short) : void|
-     | + reinitialser :void                      |
+     | + JouerMatche(t1: short, t2: short) : void|
+     | + Reinitialser :void                      |
      | + AfficherEquipes() : void                |
      | + AfficherMatchesJoues() : void           |
+     | + AfficherClassement() : void             |
      +-------------------------------------------+
+/!\ La classe championnat ne peut se créer qu'à l'aide de la classe Equipe et de la classe Match.
+
 
 Voici la marche à suivre pour utiliser la classe Championnat : 
 
+Prérequis : 
+-Avoir créer déjà des équipes pour un championnat (4 conseillé).
+
+1. Construire le championnat
+2. Ajouter les équipes aux championnat créer avec Ajouterequipe()
+3. Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
+4. Jouer les matchs avec jouerMatch
