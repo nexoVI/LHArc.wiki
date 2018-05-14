@@ -63,6 +63,7 @@ Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de b
 La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
 Voici son diagramme:
 
+     +--------------------------+
      |          Equipe          |
      +--------------------------+
      | + nom: String            |
