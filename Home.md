@@ -78,5 +78,5 @@ Voici son diagramme:
      +--------------------------+
 Voici la marche a suivre pour utiliser la classe "Equipe":
 1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
-+ Equipe(String nom, list<String> palmares, short iD)
+    + Equipe(String nom, list<String> palmares, short iD)
 2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible d’engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() affiche les palmarès gagnés par l'équipe et tous les joueurs engagés par cette équipe. 
