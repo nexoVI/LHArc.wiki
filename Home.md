@@ -68,10 +68,13 @@ Voici son diagramme:
      | - nom: String            |
      | - nombreButs: int        |
      | - niveauJoueur: int      |
+     | -lieu : String           |
      +--------------------------+
      | + getNiveauJoueur() : int|
      | + addBut() : void        |
      | + Afficher() : void      |
+     | + getLieu() : String     |
+     | +addButJoueur(int)       |
      +--------------------------+
 
 Voici la marche a suivre pour utiliser la classe "Joueur":
