@@ -54,7 +54,7 @@ Voici son diagramme:
 
 Voici la marche a suivre pour utiliser la classe "Joueur":
 1. Instancier un objet Joueur. Le constructeur prend en paramètres le nom du joueur, le nombre de Buts déjà marqué par le joueur et le niveau du joueur:
-  + Joueur(string nom, int nombreButs, int niveauJoueur)
+    + Joueur(string nom, int nombreButs, int niveauJoueur)
 2. Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
 Il est également possible d’ajouter un but marqué par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
@@ -80,6 +80,6 @@ Voici son diagramme:
 Voici la marche a suivre pour utiliser la classe "Equipe":
 
 1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmares déjà gagné et une iD de l'équipe:
-  + Equipe(String nom, list<String> palmares, short iD)
+    + Equipe(String nom, list<String> palmares, short iD)
 
 2. Ensuite, il est possible de récupérer le niveau de l'équipe avec getNiveauEquipe(). Il est également possible de engager avec la méthode engager(Joueur). Pour finir, la fonction Afficher() les palmares gagné par l'équipe et tous les joueurs engager par cette équipe. 
