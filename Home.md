@@ -63,18 +63,18 @@ Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de b
 La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
 Voici son diagramme:
 
-|          Equipe          |
-
-| + nom: String            |
-| + iD:short               |
-| + palmares: list<String> |
-| - joueurs: list<Joueur>  |
-
-| + getNiveauEquipe() : int|
-| + engager(Joueur) : void |
-| + Afficher() : void      |
-| +addpalmares(String):void|
-
+     |          Equipe          |
+     +--------------------------+
+     | + nom: String            |
+     | + iD:short               |
+     | + palmares: list<String> |
+     | - joueurs: list<Joueur>  |
+     +--------------------------+
+     | + getNiveauEquipe() : int|
+     | + engager(Joueur) : void |
+     | + Afficher() : void      |
+     | +addpalmares(String):void|
+     +--------------------------+
 Voici la marche a suivre pour utiliser la classe "Equipe":
 1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné et une iD de l'équipe:
 + Equipe(String nom, list<String> palmares, short iD)
