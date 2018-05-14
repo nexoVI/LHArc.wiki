@@ -34,3 +34,27 @@ Voici la marche a suivre pour utiliser la classe "Match":
 2. Appeler la méthode "jouer()" qui permet d'effectuer le match et d'en sortir un score pour chaque équipe.
 3. Attendre que le match soit terminé, c'est-à-dire que la méthode "isTermine()" renvoie "vrai".
 4. Aller chercher le score de chaque équipe via les getteurs.
+
+### Classe "Joueur"
+
+La classe joueur permet de mémoriser le nom, nombre de buts et le niveau d'un joueur .
+Voici son diagramme:
+
+     +--------------------------+
+     |          Joueur          |
+     +--------------------------+
+     | - nom: String            |
+     | - nombreButs: int        |
+     | - niveauJoueur: int      |
+     +--------------------------+
+     | + getNiveauJoueur() : int|
+     | + addBut() : void        |
+     | + Afficher() : void      |
+     +--------------------------+
+
+Voici la marche a suivre pour utiliser la classe "Joueur":
+1. Instancier un objet Joueur. Le constructeur prend en paramètres le nom du joueur, le nombre de Buts déjà marqué par le joueur et le niveau du joueur:
+    + Joueur(string nom, int nombreButs, int niveauJoueur)
+Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
+Il est également possible d’ajouter un but marqué par le joueur avec addBut().
+Pour finir, la fonction Afficher() affiche le nom, nombre de buts et le niveau du joueur.
