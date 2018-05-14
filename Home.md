@@ -1,7 +1,7 @@
 # Championnat de hockey LHArc
 
 Le but du projet est de créer un "simulateur" de championnat de hockey.
-Le simulateur doit être capable de créer un championnat avec un certain nombre d'équipe avec au moins 5 joueurs. Ensuite, il faut faire jouer toutes les équipes l'une contre l'autre (toute les combinaisons possible, sauf contre elle-même). Le résultat est sous forme de score qui distribuera les points en fonction. (victoire=3point, nul=1p, perdu=0p)
+Le simulateur doit être capable de créer un championnat avec un certain nombre d'équipe avec au moins 5 joueurs. Ensuite, il faut faire jouer toutes les équipes l'une contre l'autre (toute les combinaisons possible, sauf contre elle-même). Le résultat est sous forme de score qui distribuera les points en fonction. (victoire = 3 point, nul = 1 point, perdu = 0 point)
 
 Un classement devra être fait après les matchs joués.
 
