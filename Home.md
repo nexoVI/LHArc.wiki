@@ -59,7 +59,7 @@ Voici la marche a suivre pour utiliser la classe "Joueur":
 Il est également possible d’ajouter un but marqué par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
 
-Classe "Equipe"
+### Classe "Equipe"
 La classe Equipe permet de mémoriser les palmares gagné, le niveau de l'équipe et tous les joueur engagé . 
 Voici son diagramme:
 
