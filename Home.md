@@ -53,7 +53,7 @@ Voici son diagramme:
      | + Afficher() : void      |
      | +addpalmares(String):void|
      | + getLieu() : String     |
-     | + addButJoueur(int)       |
+     | + addButJoueur(int)      |
      +--------------------------+
 Voici la marche a suivre pour utiliser la classe "Equipe":
 1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné, une iD de l'équipe et le lieu de l'équipe:
@@ -83,3 +83,26 @@ Voici la marche a suivre pour utiliser la classe "Joueur":
 2. Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
 Il est également possible d’ajouter un but marqué par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
+
+### Classe Championnat
+
+La classe championnat ne peut se créer qu'à l'aide de la classe Equipe et de la classe Match.
+Voici son diagramme :
+
+     +-------------------------------------------+
+     |               Championnat                 |
+     +-------------------------------------------+
+     | - Matches: List                           |
+     | - Equipes: List                           |
+     | - Nom : String                            |
+     +-------------------------------------------+
+     | + AjouterEquipe() : int                   |
+     | + AgenderMatch() : void                   |
+     | + jouerMatche(t1: short, t2: short) : void|
+     | + reinitialser :void                      |
+     | + AfficherEquipes() : void                |
+     | + AfficherMatchesJoues() : void           |
+     +-------------------------------------------+
+
+Voici la marche à suivre pour utiliser la classe Championnat : 
+
