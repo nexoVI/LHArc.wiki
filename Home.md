@@ -42,22 +42,22 @@ Si l'on utilise un "Championnat", il n'y a pas besoin de créer de "Match": c'es
 La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
 Voici son diagramme:
 
-     +--------------------------+
-     |          Equipe          |
-     +--------------------------+
-     | + nom: String            |
-     | + iD:short               |
-     | + palmares: list<String> |
-     | - joueurs: list<Joueur>  |
-     | -lieu : String           |
-     +--------------------------+
-     | + getNiveauEquipe() : int|
-     | + engager(Joueur) : void |
-     | + Afficher() : void      |
-     | +addpalmares(String):void|
-     | + getLieu() : String     |
-     | + addButJoueur(int)      |
-     +--------------------------+
+     +---------------------------+
+     |          Equipe           |
+     +---------------------------+
+     | + nom: String             |
+     | + iD:short                |
+     | + palmares: list<String>  |
+     | - joueurs: list<Joueur>   |
+     | - lieu : String           |
+     +---------------------------+
+     | + getNiveauEquipe() : int |
+     | + engager(Joueur) : void  |
+     | + Afficher() : void       |
+     | + addpalmares(String):void|
+     | + getLieu() : String      |
+     | + addButJoueur(int)       |
+     +---------------------------+
 Voici la marche a suivre pour utiliser la classe "Equipe":
 1. Instancier un objet Equipe. Le constructeur prend en paramètres le nom de l'équipe, une list des palmarès déjà gagné, une iD de l'équipe et le lieu de l'équipe:
     + Equipe(String nom, list<String> palmares, short iD, String lieu)
@@ -118,8 +118,8 @@ Prérequis :
 
   + Construire le championnat
   + Ajouter les équipes aux championnat créé avec Ajouterequipe()
-  +  Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
-  +  Jouer les matchs avec JouerMatch(t1, t2);, t1 et t2 sont des id des équipes créées plus tôt
+  + Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
+  + Jouer les matchs avec JouerMatch(t1, t2);, t1 et t2 sont des id des équipes créées plus tôt
   + Afficher les résultats des matchs avec AfficherMatchJoues() 
     sont affichées
   + Afficher le classement avec le nombre de point gagné pendant le championnat
