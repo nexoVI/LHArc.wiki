@@ -84,7 +84,7 @@ Voici la marche a suivre pour utiliser la classe "Joueur":
 1. Instancier un objet Joueur. Le constructeur prend en paramètres le nom du joueur, le nombre de Buts déjà marqué par le joueur et le niveau du joueur:
     + Joueur(string nom, int nombreButs, int niveauJoueur)
 2. Ensuite, il est possible de récupérer le niveau du joueur avec getNiveauJoueur().
-Il est également possible d’ajouter un but marqué par le joueur avec addBut().
+Il est également possible d'incrémenter le nombre de buts marqués par le joueur avec addBut().
 Pour finir, la fonction Afficher() affiche (dans la console) le nom, nombre de buts et le niveau du joueur.
 
 ### Classe Championnat
@@ -108,24 +108,24 @@ Voici son diagramme :
      | + AfficherMatchesJoues() : void           |
      | + AfficherClassement() : void             |
      +-------------------------------------------+
-/!\ La classe championnat ne peut se créer qu'à l'aide de la classe Equipe et de la classe Match.
 
+:warning: La classe championnat ne peut se créer qu'à l'aide de la classe Equipe et de la classe Match.
 
 Voici la marche à suivre pour utiliser la classe Championnat : 
 
 Prérequis : 
--Avoir créer déjà des équipes pour un championnat (4 conseillé).
+- Avoir créé déjà des équipes pour un championnat (4 conseillé).
 
   + Construire le championnat
-  + Ajouter les équipes aux championnat créer avec Ajouterequipe()
+  + Ajouter les équipes aux championnat créé avec Ajouterequipe()
   +  Agender des matchs avec AgenderMatch() qui va créer les matchs en fonction du nombre d'équipes inscrites
-  +  Jouer les matchs avec JouerMatch(t1, t2), t1 et t2 sont des id des équipes créer avant
+  +  Jouer les matchs avec JouerMatch(t1, t2);, t1 et t2 sont des id des équipes créées plus tôt
   + Afficher les résultats des matchs avec AfficherMatchJoues() 
     sont affichées
-  + Afficher le classementavec le nombre de point gagné pendant le championnat
+  + Afficher le classement avec le nombre de point gagné pendant le championnat
 
-Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe()
-La méthode Reinitialiser() permet de vider les paramètres du championnat
+Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe().
+La méthode Reinitialiser() permet de vider les paramètres du championnat.
 
 ## Utilisation
 ### Marche à suivre
