@@ -5,3 +5,10 @@ Le simulateur permet de créer un championnat avec un certain nombre d'équipe a
  + une victoire = 3 points,
  + un match nul = 1 point,
  + un match perdu = 0 point.
+
+## Utilisation
+### Marche à suivre
+Voici un résumé de la marche à suivre pour jouer un championnat:
+1. Instancier des "Joueur".
+2. Instancier des "Equipe", et y ajouter les "Joueur" instanciés.
+3. Instancier un "Championnat", et y ajouter les "Equipes". Voir ensuite le chapitre **Aperçu des classes - Classe "Championnat"** pour l'utilisation du "Championnat".
