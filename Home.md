@@ -36,6 +36,8 @@ Voici la marche a suivre pour utiliser la classe "Match":
 3. Attendre que le match soit terminé, c'est-à-dire que la méthode "isTermine()" renvoie "vrai".
 4. Aller chercher le score de chaque équipe via les getteurs.
 
+Si l'on utilise un "Championnat", il n'y a pas besoin de créer de "Match": c'est la classe "Championnat qui s'occupe de créer des "Match" entre toutes les équipes.
+
 ### Classe "Equipe"
 La classe Equipe permet de mémoriser les palmarès gagnés, le niveau de l'équipe et tous les joueurs engagés . 
 Voici son diagramme:
@@ -124,3 +126,10 @@ Prérequis :
 
 Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe()
 La méthode Reinitialiser() permet de vider les paramètres du championnat
+
+## Utilisation
+### Marche à suivre
+Voici un résumé de la marche à suivre pour jouer un championnat:
+1. Instancier des "Joueur".
+2. Instancier des "Equipe", et y ajouter les "Joueur" instanciés.
+3. Instancier un "Championnat", et y ajouter les "Equipes". Voir ensuite le chapitre **Aperçu des classes - Classe "Championnat"** pour l'utilisation du "Championnat".
