@@ -119,10 +119,3 @@ Prérequis :
 
 Il est aussi possible de voir les statistiques des équipes créées avec AfficherEquipe().
 La méthode Reinitialiser() permet de vider les paramètres du championnat.
-
-## Utilisation
-### Marche à suivre
-Voici un résumé de la marche à suivre pour jouer un championnat:
-1. Instancier des "Joueur".
-2. Instancier des "Equipe", et y ajouter les "Joueur" instanciés.
-3. Instancier un "Championnat", et y ajouter les "Equipes". Voir ensuite le chapitre **Aperçu des classes - Classe "Championnat"** pour l'utilisation du "Championnat".
